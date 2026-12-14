@@ -1,18 +1,53 @@
-<!doctype html><html lang="ja"><head>
+<!doctype html>
+<html lang="ja">
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LuxVoice — 話すだけで、すっと書ける。</title>
-<link rel="stylesheet" href="style.css">
-</head><body><div class="wrap">
-<header class="site"><a href="./">LuxVoice</a><nav><a href="support/">サポート</a><a href="privacy/">プライバシー</a></nav></header>
-
-<div class="hero">
-<h1>話すだけで、<br>すっと書ける。</h1>
-<p class="tagline">声で書く、新しい入力体験。<br>思いついたことを、声で文字に。いつもの入力欄へ。</p>
-<div class="btns">
-<a class="btn primary" href="support/">サポート</a>
-<a class="btn ghost" href="privacy/">プライバシーポリシー</a>
+<title>LuxVoice｜話すだけで、すっと書ける。音声入力と会議の文字起こし</title>
+<meta name="description" content="メールも、メモも、会議の記録も。LuxVoiceは、話した言葉を読みやすく整える音声入力アプリです。iPhone・iPadで無料で始められます。">
+<meta name="theme-color" content="#062729">
+<meta property="og:title" content="LuxVoice｜話すだけで、すっと書ける。">
+<meta property="og:description" content="話した言葉を、いつものアプリでそのまま送れる文章に。">
+<meta property="og:image" content="https://lightning-jp-inc.github.io/luxvoice-site/media/cover.jpg">
+<meta property="og:url" content="https://lightning-jp-inc.github.io/luxvoice-site/">
+<meta property="og:type" content="website">
+<link rel="icon" href="media/icon.png"><link rel="stylesheet" href="home.css"><script defer src="home.js"></script>
+</head>
+<body>
+<main>
+<section class="hero" id="top">
+<video muted playsinline preload="none" poster="media/cover.jpg" src="media/day.mp4" aria-hidden="true"></video>
+<header class="wrap"><a class="brand" href="#top"><img src="media/icon.png" alt="" width="38" height="38">LuxVoice</a>
+<nav><a href="#write">音声入力</a><a href="#meet">会議録音</a><a href="#plans">料金</a><a href="support/">サポート</a></nav>
+<a class="pill" href="https://apps.apple.com/jp/app/id6761143709">無料で始める <span>↗</span></a></header>
+<div class="wrap lead"><h1>話すだけで、<br>すっと書ける。</h1>
+<p>言い直しも、話し言葉も、読みやすく。<br>いつものアプリに、声で入力。</p>
+<a class="download" href="https://apps.apple.com/jp/app/id6761143709">App Storeからダウンロード <span>↗</span></a>
+<small>iPhone・iPad 対応　／　Mac版は準備中</small></div>
+<div class="wrap controls"><a href="#write">↓　入力例を見る</a><button hidden id="play">映像を再生</button></div>
+</section>
+<section class="wrap pair" id="write">
+<div class="copy"><h2>言い直しても、<br>そのまま話して。</h2>
+<p>メールやチャットの入力欄で、キーボードのマイクをタップ。話し終えると、余分な言葉を省き、句読点を添えて文章を整えます。</p>
+<div class="examples" aria-label="入力例を選択"><button aria-pressed="true">連絡</button><button aria-pressed="false">メール</button><button aria-pressed="false">メモ</button></div>
+<p class="said" id="said">「明日の打ち合わせ、えっと、10時、じゃなくて11時からでお願いします」</p>
+<button id="run">▶　整形の例を再生</button>
 </div>
-</div>
-
-<footer class="site"><span>© 2026 LuxVoice</span><a href="mailto:lightning.jp.corp@gmail.com">お問い合わせ</a></footer>
-</div></body></html>
+<div class="phone"><div class="note"><span>入力イメージ</span><div aria-live="polite" id="result">明日の打ち合わせは、11時からでお願いします。</div></div><img src="media/keyboard.png" id="keys" alt="LuxVoiceの音声入力キーボード" width="402" height="296"></div>
+</section>
+<section id="meet"><div class="wrap pair">
+<div class="copy"><h2>会議中は、<br>話に集中。</h2><p>録音した会話を文字に起こし、あとから発言を読み返せます。決まったことや次にやることは、議事録にまとめて確認できます。</p>
+<p class="fine">初回の会議は無料。2回目からはProで、何度でも。</p></div>
+<img class="meeting" src="media/meeting.png" loading="lazy" alt="体験会の準備について話した会議の発言記録"></div></section>
+<section class="wrap price" id="plans"><h2>まずは、無料で。</h2>
+<div class="tiers"><article><h3>無料</h3><div class="amount">0円</div><p>毎日の音声入力と、標準の文章整形に。</p><ul><li>キーボードからの音声入力</li><li>よく使う名前や用語を辞書に登録</li><li>最初の会議を録音・文字起こし</li></ul></article>
+<article><h3>LuxVoice Pro</h3><div class="amount">月額 780円 <span>／ 年額 6,480円</span></div><p>高品質な文章整形で、読みやすい段落や箇条書きに。</p><ul><li>高品質な文章整形（対応端末のみ）</li><li>辞書の登録件数は無制限</li><li>会議の録音・文字起こしは回数無制限</li></ul><p class="fine">対象の方は7日間無料。無料期間終了後は選んだプランの料金で自動更新されます。</p></article></div>
+<a class="download" href="https://apps.apple.com/jp/app/id6761143709">無料でダウンロード <span>↗</span></a></section>
+<section class="faq wrap"><h2>よくある質問</h2>
+<details><summary>話した音声はどこで処理されますか？</summary><p>音声は端末内で文字にします。高品質な文章整形は初期設定でオフです。オンにした場合は、辞書を適用した文章と整形の指示をAppleのクラウドに送ります。整形のために録音音声を送ることはありません。</p></details>
+<details><summary>いつものアプリで使えますか？</summary><p>カスタムキーボードが使えるアプリで入力できます。パスワード欄など、利用できない場所もあります。<a href="support/">キーボードの設定方法を見る</a></p></details>
+<details><summary>Macでも使えますか？</summary><p>Mac版は現在、一般公開に向けて準備中です。公開後はこのページからダウンロード方法をご案内します。</p></details>
+<details><summary>機種変更後もProを使えますか？</summary><p>契約時と同じApple AccountでApp Storeにサインインし、LuxVoiceの設定から「購入を復元」を選んでください。<a href="https://apps.apple.com/account/subscriptions">サブスクリプションの管理</a></p></details>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="media/icon.png" width="32" height="32" alt="">LuxVoice</a><a href="support/">サポート</a><a href="privacy/">プライバシー</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約</a><a href="mailto:lightning.jp.corp@gmail.com">お問い合わせ</a><small>© 2026 Luxar</small></div></footer>
+</body></html>

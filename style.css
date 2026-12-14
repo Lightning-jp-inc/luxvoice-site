@@ -35,3 +35,5 @@ footer.site a{color:var(--muted);}
 .btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;}
 .btn.primary{background:var(--teal);color:#fff;}
 .btn.ghost{border:1px solid var(--hairline);color:var(--ink2);background:var(--surface);}
+
+:root{--paper:#fff;--paper-bright:#fff;--subtle:#f1f7f6;--hairline:#ccdedc;--ink:#092c2a;--ink2:#173d39;--muted:#42645e}
